@@ -262,13 +262,13 @@ section .table-layout-container div {
 
 # 보고서 예시 화면
 
-![w:1010px](<assets/나눔셈 보고서 예시.jpeg>)
+![w:1010px](<assets/나눔셈 보고서 예시.jpeg>)
 
 ---
 
 # 대략적인 보고서 조회 다이어그램
 
-![w:850px](<assets/나눔셈 보고서 조회 시퀀스 다이어그램.jpg>)
+![w:850px](<assets/나눔셈 보고서 조회 시퀀스 다이어그램.jpg>)
 
 ---
 
@@ -385,7 +385,7 @@ section {
 
 AJAX 호출 시 측정
 
-![alt text](<assets/나눔셈 웹 성능 분석1.png>)
+![alt text](<assets/나눔셈 웹 성능 분석1.png>)
 
 ---
 
@@ -394,7 +394,7 @@ AJAX 호출 시 측정
 AJAX success가 많이 반복되길래 result 값 긴 것 복사해서 하드 코딩 후 테스트하니까 똑같이 느림
 즉, AJAX 때문은 아닌 것. success 가 많아서 반복 호출되는 것 같지만 BreakPoint 및 console.log 를 찍어보았을때 그렇지 않았으며 성능 도구가 논리적 단위로 나눠놓은 듯
 
-![alt text](<assets/나눔셈 웹 성능 분석2.png>)
+![alt text](<assets/나눔셈 웹 성능 분석2.png>)
 
 ---
 
@@ -405,7 +405,7 @@ AJAX success가 많이 반복되길래 result 값 긴 것 복사해서 하드 �
 - row 개수 만큼 반복적으로 순회하면서 jqGrid 를 호출해서 계속 리렌더링하기 때문에 Cost가 매우 높음
 - 웹 브라우저 성능의 아래의 방법으로 찾음
 
-![alt text](<assets/나눔셈 웹 성능 분석3.png>)
+![alt text](<assets/나눔셈 웹 성능 분석3.png>)
 
 ---
 
